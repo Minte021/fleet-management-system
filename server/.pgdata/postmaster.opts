@@ -1,0 +1,1 @@
+/home/minte/fleet-management/server/node_modules/@embedded-postgres/linux-x64/native/bin/postgres "-D" "/home/minte/fleet-management/server/.pgdata" "-p" "5433"
